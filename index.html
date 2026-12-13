@@ -1,0 +1,332 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>سمت | أزياء معاصرة بتفاصيل خالدة</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root {
+--bg: #faf8f5;
+--surface: #ffffff;
+--text: #1c1917;
+--muted: #6b655e;
+--accent: #8c5e3c;
+--accent-dark: #6e482c;
+--border: #e7e2da;
+}
+
+* {
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+
+body {
+font-family: 'Cairo', sans-serif;
+background-color: var(--bg);
+color: var(--text);
+line-height: 1.6;
+}
+
+.topbar {
+background-color: var(--text);
+color: #fff;
+text-align: center;
+padding: 8px 16px;
+font-size: 13px;
+}
+
+header {
+background-color: var(--surface);
+border-bottom: 1px solid var(--border);
+position: sticky;
+top: 0;
+z-index: 10;
+}
+
+.nav-container {
+max-width: 1160px;
+margin: 0 auto;
+padding: 16px 20px;
+display: flex;
+align-items: center;
+justify-content: space-between;
+gap: 16px;
+}
+
+.brand {
+font-size: 26px;
+font-weight: 800;
+color: var(--text);
+text-decoration: none;
+letter-spacing: 0.5px;
+}
+
+.brand span {
+display: block;
+font-size: 11px;
+font-weight: 600;
+color: var(--accent);
+letter-spacing: 2px;
+margin-top: -4px;
+}
+
+nav {
+display: flex;
+gap: 24px;
+flex-wrap: wrap;
+}
+
+nav a {
+text-decoration: none;
+color: var(--text);
+font-weight: 600;
+font-size: 15px;
+transition: color 0.2s;
+}
+
+nav a:hover {
+color: var(--accent);
+}
+
+.hero {
+max-width: 1160px;
+margin: 28px auto;
+padding: 0 20px;
+}
+
+.hero-box {
+background: linear-gradient(120deg, #efe7dc 0%, #e3d5c3 100%);
+border-radius: 20px;
+padding: 44px 36px;
+display: grid;
+grid-template-columns: 1.15fr 0.85fr;
+align-items: center;
+gap: 32px;
+border: 1px solid var(--border);
+}
+
+.tag {
+display: inline-block;
+background: rgba(140, 94, 60, 0.14);
+color: var(--accent-dark);
+padding: 4px 12px;
+border-radius: 999px;
+font-size: 13px;
+font-weight: 700;
+margin-bottom: 14px;
+}
+
+.hero h1 {
+font-size: 38px;
+line-height: 1.25;
+margin-bottom: 14px;
+font-weight: 800;
+}
+
+.hero p {
+color: var(--muted);
+font-size: 16px;
+margin-bottom: 24px;
+max-width: 520px;
+}
+
+.btn {
+display: inline-block;
+background-color: var(--accent);
+color: #fff;
+text-decoration: none;
+padding: 12px 26px;
+border-radius: 10px;
+font-weight: 700;
+font-size: 15px;
+transition: background-color 0.2s;
+}
+
+.btn:hover {
+background-color: var(--accent-dark);
+}
+
+.hero-media {
+border-radius: 16px;
+overflow: hidden;
+height: 340px;
+background: #dfd3c3;
+box-shadow: 0 12px 30px rgba(28, 25, 23, 0.1);
+}
+
+.hero-media img {
+width: 100%;
+height: 100%;
+object-fit: cover;
+display: block;
+}
+
+.section {
+max-width: 1160px;
+margin: 48px auto;
+padding: 0 20px;
+}
+
+.section-title {
+font-size: 24px;
+font-weight: 800;
+margin-bottom: 20px;
+}
+
+.grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+gap: 20px;
+}
+
+.card {
+background: var(--surface);
+border: 1px solid var(--border);
+border-radius: 14px;
+padding: 16px;
+transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+transform: translateY(-4px);
+box-shadow: 0 10px 24px rgba(28, 25, 23, 0.06);
+}
+
+.thumb {
+height: 220px;
+border-radius: 10px;
+overflow: hidden;
+background: #f2ece4;
+margin-bottom: 14px;
+}
+
+.thumb img {
+width: 100%;
+height: 100%;
+object-fit: cover;
+display: block;
+}
+
+.card h3 {
+font-size: 18px;
+margin-bottom: 6px;
+}
+
+.price {
+color: var(--accent-dark);
+font-weight: 800;
+font-size: 16px;
+margin-top: 8px;
+}
+
+footer {
+background: var(--surface);
+border-top: 1px solid var(--border);
+text-align: center;
+padding: 24px 16px;
+color: var(--muted);
+font-size: 14px;
+margin-top: 60px;
+}
+
+@media (max-width: 820px) {
+.hero-box {
+grid-template-columns: 1fr;
+padding: 32px 20px;
+}
+.hero h1 {
+font-size: 30px;
+}
+.hero-media {
+height: 260px;
+}
+}
+</style>
+</head>
+<body>
+<div class="topbar">تشكيلة الموسم الجديدة متوفرة الآن — توصيل سريع ومريح</div>
+
+<header>
+<div class="nav-container">
+<a href="#" class="brand">
+سمت
+<span>SAMT</span>
+</a>
+<nav>
+<a href="#">الرئيسية</a>
+<a href="#products">وصل حديثاً</a>
+<a href="#products">نسائي</a>
+<a href="#products">رجالي</a>
+<a href="#products">إكسسوارات</a>
+</nav>
+</div>
+</header>
+
+<section class="hero">
+<div class="hero-box">
+<div>
+<span class="tag">مجموعة الموسم</span>
+<h1>أناقةٌ لا يحدّها الزمن</h1>
+<p>قطع مختارة بعناية بألوان مستوحاة من هدوء الطبيعة وتفاصيل تناسب إطلالتك اليومية بكل بساطة.</p>
+<a href="#products" class="btn">تسوّق المجموعة ←</a>
+</div>
+<div class="hero-media">
+<img
+src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=80"
+alt="إطلالة أزياء عصرية من سمت"
+/>
+</div>
+</div>
+</section>
+
+<section id="products" class="section">
+<h2 class="section-title">مختارات من المتجر</h2>
+<div class="grid">
+<div class="card">
+<div class="thumb">
+<img
+src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=800&q=80"
+alt="معطف خريفي أنيق"
+/>
+</div>
+<h3>معطف خريفي أنيق</h3>
+<p style="color: var(--muted); font-size: 14px;">قصة مريحة ولون دافئ مناسب للأيام المعتدلة.</p>
+<div class="price">8,500 د.ج</div>
+</div>
+
+<div class="card">
+<div class="thumb">
+<img
+src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=800&q=80"
+alt="قميص كتان عملي"
+/>
+</div>
+<h3>قميص كتان عملي</h3>
+<p style="color: var(--muted); font-size: 14px;">خامة خفيفة وتهوية ممتازة للإطلالات اليومية.</p>
+<div class="price">4,200 د.ج</div>
+</div>
+
+<div class="card">
+<div class="thumb">
+<img
+src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=80"
+alt="طقم يومي متناسق"
+/>
+</div>
+<h3>طقم يومي متناسق</h3>
+<p style="color: var(--muted); font-size: 14px;">تصميم بسيط يجمع بين الراحة والمظهر المرتب.</p>
+<div class="price">7,900 د.ج</div>
+</div>
+</div>
+</section>
+
+<footer>
+© 2026 سمت (SAMT) — جميع الحقوق محفوظة
+</footer>
+</body>
+</html>
